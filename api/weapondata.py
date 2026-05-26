@@ -1,6 +1,7 @@
 import random
 import re
 import requests
+from api.weapondata_temp import RAW
 
 
 URL = 'https://splatoonwiki.org/wiki/List_of_weapons_in_Splatoon_3'
@@ -15,7 +16,7 @@ def get():
 
 
 def scrape_wiki_page():
-    html = get()
+    html = RAW  # TODO: Fetching from wiki page stopped working. Use raw HTML as temp fix
     tabledata = []
     headerdata = []
     table = html.replace('\n', '').partition('<tbody')[2].partition('</tbody>')[0]
