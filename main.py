@@ -6,12 +6,14 @@ import discord
 from discord.ext import commands
 from discord.ext.commands.errors import CommandNotFound, NotOwner
 
-from api import maplist
-from core.commands import Commands
-from core.appcommands import AppCommands
-from core.event_listeners import EventListeners
-from core.scheduled_tasks import ScheduledTasks
-from core.config import Config
+from src.services import maplist
+from src.core.commands import Commands
+from src.core.appcommands import AppCommands
+from src.core.event_listeners import EventListeners
+from src.core.scheduled_tasks import ScheduledTasks
+from src.core.config import Config
+
+ROOTDIR = os.path.dirname(__file__)
 
 load_dotenv()
 TOKEN = os.getenv('TOKEN')
@@ -23,7 +25,7 @@ bot = commands.Bot(
     help_command=None
 )
 
-config = Config(CONFIGPATH, bot)
+config = Config(os.path.join(ROOTDIR, CONFIGPATH), bot)
 
 @bot.event
 async def on_ready():
@@ -38,7 +40,7 @@ async def on_ready():
     await ScheduledTasks.update_shop_embeds(bot.guilds, config)
     await ScheduledTasks.check_new_patch(bot.guilds, config)
 
-    print(f'Connected: {datetime.datetime.now().strftime("%m/%d/%Y %H:%M:%S")}')
+    print(f'Online: {datetime.datetime.now().strftime("%m/%d/%Y %H:%M:%S")}')
 
 
 @bot.event

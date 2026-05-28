@@ -7,11 +7,11 @@ from typing import Iterable
 import discord
 from discord.ext import commands, tasks
 
-from api import splatoon3ink, patchnotes
-from core import embeds
-from core.config import Config
-from utils.paginator import Paginator
-from utils.time_utils import to_timestamp, now
+from src.services import patchnotes, splatoon3ink
+from src.core import embeds
+from src.core.config import Config
+from src.utils.paginator import Paginator
+from src.utils.time_utils import to_timestamp, now
 
 class ScheduledTasks(commands.Cog):
     def __init__(self, bot: commands.Bot, config: Config):

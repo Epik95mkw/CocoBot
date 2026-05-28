@@ -3,11 +3,11 @@ from discord import app_commands
 from discord.ext import commands
 from discord.app_commands import command as slash_command
 
-from api import patchnotes, weapondata, splatoon3ink
-from core import embeds
-from core.config import Config
-from core.scheduled_tasks import ScheduledTasks
-from utils.paginator import Paginator
+from src.services import patchnotes, weapondata, splatoon3ink
+from src.core import embeds
+from src.core.config import Config
+from src.core.scheduled_tasks import ScheduledTasks
+from src.utils.paginator import Paginator
 
 
 @app_commands.guild_only()

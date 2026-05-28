@@ -1,6 +1,6 @@
 from discord.ext.commands import Bot, Cog
 from discord import RawReactionActionEvent, RawMessageDeleteEvent
-from core.config import Config
+from src.core.config import Config
 
 
 class EventListeners(Cog):

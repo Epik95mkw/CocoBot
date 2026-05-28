@@ -1,7 +1,7 @@
 import random
 import re
 import requests
-from api.weapondata_temp import RAW
+from src.services.weapondata_temp import RAW
 
 
 URL = 'https://splatoonwiki.org/wiki/List_of_weapons_in_Splatoon_3'

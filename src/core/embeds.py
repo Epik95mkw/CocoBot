@@ -2,9 +2,9 @@ import sys
 from datetime import datetime
 from typing import TypedDict, NotRequired
 
-from api import splatoon3ink
-from api.splatoon3ink.schedules import TurfRotation, SalmonRunRotation, ChallengeEvent, SplatfestData
-from utils.time_utils import to_timestamp, now
+from src.services import splatoon3ink
+from src.services.splatoon3ink.schedules import TurfRotation, SalmonRunRotation, ChallengeEvent, SplatfestData
+from src.utils.time_utils import to_timestamp, now
 
 
 # Discord Embed objects, as defined by Discord API (not comprehensive)

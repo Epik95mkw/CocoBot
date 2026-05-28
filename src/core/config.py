@@ -79,7 +79,8 @@ GUILD_TEMPLATE: GuildConfig = {
 
 class Config:
     def __init__(self, path: str, bot: commands.Bot):
-        self.path = os.path.join(os.path.dirname(__file__), f'..{path}')
+        print(f'Config Path: {path}')
+        self.path = path
         self._bot = bot
         self._config = {}
         self._loaded = False

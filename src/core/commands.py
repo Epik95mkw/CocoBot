@@ -3,8 +3,8 @@ import random
 from discord.ext import commands
 from discord.ext.commands import command
 
-from api import weapondata, maplist
-from core.config import Config
+from src.services import weapondata, maplist
+from src.core.config import Config
 
 
 class Commands(commands.Cog):
