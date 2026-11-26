@@ -228,7 +228,7 @@ async def _handle_announcements(
         challenge_start = to_timestamp(challenges[0]['timePeriods'][0]['startTime'])
         challenges_msg = f'The {challenges[0]["leagueMatchSetting"]["leagueMatchEvent"]["name"]} event is now open.'
         announcements.append(
-            (challenge_start, challenges_msg, 'main')
+            (challenge_start, challenges_msg, None)
         )
 
     if eggstra:

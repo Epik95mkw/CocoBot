@@ -85,14 +85,14 @@ async def set_config(ctx: commands.Context):
 
 @bot.command(name='get-maplist')
 @commands.is_owner()
-async def get_config(ctx: commands.Context):
+async def get_maplist(ctx: commands.Context):
     """ Only bot owner can use. Send maplist.json file. """
     await ctx.send(file=discord.File(maplist.path))
 
 
 @bot.command(name='set-maplist')
 @commands.is_owner()
-async def set_config(ctx: commands.Context):
+async def set_maplist(ctx: commands.Context):
     """ Only bot owner can use. Overwrite maplist.json with given file. """
     if not ctx.message.attachments:
         await ctx.send('Missing attachment')
